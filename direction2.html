@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>טירה על הים — כיוון: Refined Venue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500;600&family=Frank+Ruhl+Libre:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1A1816;          /* warm near-black */
+    --ink-2:#272320;
+    --paper:#FFFFFF;
+    --cream:#FAF7F2;        /* warm off-white */
+    --bronze:#B5946A;       /* muted champagne/bronze accent */
+    --bronze-d:#977A52;
+    --text:#2A2622;
+    --muted:#7A7166;
+    --line:#E6DFD4;
+    --line-dark:rgba(255,255,255,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Heebo',sans-serif;background:var(--paper);color:var(--text);line-height:1.8;font-weight:300;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-weight:300;letter-spacing:.01em}
+  .wrap{max-width:1240px;margin-inline:auto;padding-inline:40px}
+  .eyebrow{font-size:.74rem;letter-spacing:.38em;font-weight:500;color:var(--bronze-d);text-transform:uppercase}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:'Heebo';font-weight:400;font-size:.95rem;letter-spacing:.06em;padding:16px 38px;cursor:pointer;text-decoration:none;border-radius:0;transition:all .3s ease}
+  .btn-bronze{background:var(--bronze);color:#1a1510;border:1px solid var(--bronze)}
+  .btn-bronze:hover{background:transparent;color:var(--bronze)}
+  .btn-lineW{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+  .btn-lineW:hover{background:#fff;color:var(--ink)}
+  .btn-lineD{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  .btn-lineD:hover{background:var(--ink);color:#fff}
+
+  /* Header */
+  header{position:absolute;top:0;left:0;right:0;z-index:10;padding:30px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .logo-txt{font-family:'Frank Ruhl Libre';font-size:1.55rem;color:#fff;letter-spacing:.04em}
+  .nav-links{display:flex;gap:40px}
+  .nav-links a{color:rgba(255,255,255,.9);text-decoration:none;font-size:.92rem;letter-spacing:.04em}
+  .nav-links a:hover{color:var(--bronze)}
+
+  /* Hero — dark, full-bleed, centered, minimal */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:rgba(20,18,16,.48)}
+  .hero-inner{position:relative;z-index:2;max-width:760px;padding:0 24px}
+  .hero .eyebrow{color:var(--bronze);display:block;margin-bottom:28px}
+  .hero h1{font-size:clamp(2.8rem,6vw,5.4rem);line-height:1.06;font-weight:200;margin-bottom:26px}
+  .hero h1 b{font-weight:500}
+  .hero p{font-size:1.15rem;color:rgba(255,255,255,.86);font-weight:300;max-width:520px;margin:0 auto 40px}
+  .hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .hr-line{width:1px;height:64px;background:rgba(255,255,255,.4);margin:38px auto 0}
+
+  /* About — light, centered, airy */
+  .about{padding:130px 0;text-align:center;background:var(--paper)}
+  .about .eyebrow{display:block;margin-bottom:24px}
+  .about h2{font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.2;margin-bottom:26px;color:var(--ink)}
+  .about p{font-size:1.12rem;color:var(--muted);max-width:680px;margin:0 auto;font-weight:300}
+
+  /* Feature trio — big photos, flat */
+  .features{padding:0 0 130px;background:var(--paper)}
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .feat{position:relative;aspect-ratio:3/4;overflow:hidden;background-size:cover;background-position:center}
+  .feat::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,18,16,.7),rgba(20,18,16,0) 55%)}
+  .feat span{position:absolute;z-index:2;bottom:30px;right:30px;left:30px;color:#fff}
+  .feat b{font-family:'Frank Ruhl Libre';font-weight:400;font-size:1.5rem;display:block}
+  .feat small{font-size:.86rem;color:rgba(255,255,255,.75);letter-spacing:.04em}
+
+  /* Culinary — dark, food-forward */
+  .culinary{background:var(--ink);color:#fff}
+  .cul-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;min-height:560px}
+  .cul-photo{background-size:cover;background-position:center}
+  .cul-text{display:flex;flex-direction:column;justify-content:center;padding:90px 80px}
+  .cul-text .eyebrow{color:var(--bronze);display:block;margin-bottom:24px}
+  .cul-text h2{font-size:clamp(2rem,3.4vw,2.9rem);margin-bottom:24px;font-weight:200}
+  .cul-text p{color:rgba(255,255,255,.78);font-weight:300;font-size:1.08rem;margin-bottom:18px;max-width:480px}
+  .cul-divider{width:54px;height:1px;background:var(--bronze);margin:8px 0 26px}
+
+  /* CTA band */
+  .cta{padding:110px 0;text-align:center;background:var(--cream)}
+  .cta h2{font-size:clamp(1.8rem,3.2vw,2.6rem);color:var(--ink);font-weight:300;margin-bottom:14px}
+  .cta p{color:var(--muted);margin-bottom:34px}
+
+  @media(max-width:880px){
+    .nav-links{display:none}
+    .feat-grid{grid-template-columns:1fr 1fr}
+    .cul-grid{grid-template-columns:1fr}
+    .cul-photo{min-height:300px}
+    .cul-text{padding:54px 36px}
+    .wrap{padding-inline:24px}
+  }
+  @media(max-width:560px){.feat-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <span class="logo-txt">טירה על הים</span>
+    <nav class="nav-links">
+      <a href="#">אודות</a><a href="#">אולמות</a><a href="#">מטבח שף</a><a href="#">גלריה</a><a href="#">צרו קשר</a>
+    </nav>
+    <a href="#" class="btn btn-lineW" style="padding:12px 26px">תיאום סיור</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('images/v01.jpeg')"></div>
+  <div class="hero-inner">
+    <span class="eyebrow">גן אירועים · חוף הים · אשדוד</span>
+    <h1>טירה <b>על הים</b></h1>
+    <p>גן אירועים על חוף ימה של אשדוד — לחתונות ולאירועי בוטיק בלתי נשכחים, מ-50 עד 380 איש.</p>
+    <div class="hero-actions">
+      <a href="#" class="btn btn-bronze">בדיקת תאריך</a>
+      <a href="#" class="btn btn-lineW">לצפייה בגלריה</a>
+    </div>
+    <div class="hr-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="wrap">
+    <span class="eyebrow">ברוכים הבאים</span>
+    <h2>חוויית אירוח מושלמת מול הים</h2>
+    <p>גן אירועים חדש בפריים לוקיישן על חוף ימה של אשדוד — נוף בלתי נשכח, מערכות סאונד ותאורה מהטובות בעולם, עיצוב קונספטואלי ומטבח שף מגוון ברמה הגבוהה ביותר. גן פתוח או סגור, בכל ימות השנה.</p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="wrap feat-grid">
+    <div class="feat" style="background-image:url('images/v07.jpeg')"><span><b>חתונות</b><small>חופה מול השקיעה</small></span></div>
+    <div class="feat" style="background-image:url('images/v05.png')"><span><b>אירועי בוטיק</b><small>אינטימי ומעוצב</small></span></div>
+    <div class="feat" style="background-image:url('images/v06.jpeg')"><span><b>אירועי חברה</b><small>כנסים ומסיבות</small></span></div>
+  </div>
+</section>
+
+<!-- CULINARY -->
+<section class="culinary">
+  <div class="cul-grid">
+    <div class="cul-text">
+      <span class="eyebrow">מטבח שף</span>
+      <h2>הטעם של אירוע מושלם</h2>
+      <div class="cul-divider"></div>
+      <p>מטבח שף מגוון ברמה הגבוהה ביותר — תפריט שמותאם אישית לכם ולאורחים, עם חומרי גלם טריים והגשה מוקפדת לכל פרט.</p>
+      <p>כי אירוע נזכר גם דרך הצלחת.</p>
+      <a href="#" class="btn btn-bronze" style="margin-top:14px;align-self:flex-start">לתפריט ולפרטים</a>
+    </div>
+    <div class="cul-photo" style="background-image:url('images/food.jpg');background-color:#2b2520"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <span class="eyebrow">בואו נתחיל</span>
+    <h2>נשמח לתכנן איתכם את האירוע</h2>
+    <p>בדיקת תאריך פנוי והצעת מחיר אישית — ללא התחייבות.</p>
+    <a href="#" class="btn btn-lineD">צרו קשר</a>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+# local scrape of the client's original site (not part of the new site)
+site.html
+# background task output / temp
+*.output
+# instagram scrape attempts (junk)
+ig_embed.html
+ig_main.html

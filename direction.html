@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>טירה על הים — כיוון עיצובי: Coastal Light</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Heebo:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#F7F3EC;       /* sand foam background */
+    --ivory-2:#EFE8DB;
+    --paper:#FFFFFF;
+    --ink:#26231E;         /* soft charcoal text */
+    --muted:#736B5F;       /* warm stone */
+    --sea:#3F6F66;         /* muted deep sea-teal accent */
+    --sea-soft:#7FA39B;
+    --sand:#CBBba2;        /* hairline / detail */
+    --line:rgba(38,35,30,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Heebo',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.serif{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:400}
+  .wrap{max-width:1200px;margin-inline:auto;padding-inline:32px}
+  .eyebrow{font-size:.78rem;letter-spacing:.32em;color:var(--sea);font-weight:500;text-transform:uppercase}
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:'Heebo';font-weight:500;font-size:1rem;padding:15px 32px;border-radius:2px;cursor:pointer;transition:all .25s ease;text-decoration:none}
+  .btn-solid{background:var(--sea);color:#fff;border:1px solid var(--sea)}
+  .btn-solid:hover{background:transparent;color:var(--sea)}
+  .btn-line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  .btn-line:hover{background:var(--ink);color:var(--ivory)}
+
+  /* Header */
+  header{position:absolute;top:0;left:0;right:0;z-index:10;padding:28px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between}
+  .logo-txt{font-family:'Frank Ruhl Libre';font-size:1.5rem;color:#fff;letter-spacing:.02em}
+  .nav-links{display:flex;gap:34px}
+  .nav-links a{color:rgba(255,255,255,.92);text-decoration:none;font-size:.98rem;font-weight:400}
+  .nav-links a:hover{color:#fff}
+
+  /* Hero — editorial split */
+  .hero{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+  .hero-photo{position:relative;background-size:cover;background-position:center}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(38,35,30,.12),transparent)}
+  .hero-text{display:flex;flex-direction:column;justify-content:center;padding:80px 70px;background:var(--ivory)}
+  .hero-text .eyebrow{margin-bottom:26px}
+  .hero h1{font-size:clamp(2.6rem,4.4vw,4.2rem);line-height:1.08;font-weight:300;color:var(--ink);margin-bottom:24px}
+  .hero h1 em{font-style:italic;color:var(--sea)}
+  .hero p{font-size:1.12rem;color:var(--muted);max-width:440px;margin-bottom:38px;font-weight:300}
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+
+  /* thin stats bar */
+  .stats{background:var(--ink);color:var(--ivory)}
+  .stats .wrap{display:flex;justify-content:space-between;gap:20px;padding:30px 32px;flex-wrap:wrap}
+  .stat{display:flex;flex-direction:column;gap:4px;text-align:center;flex:1;min-width:150px}
+  .stat b{font-family:'Frank Ruhl Libre';font-size:1.7rem;font-weight:400}
+  .stat span{font-size:.82rem;color:rgba(247,243,236,.6);letter-spacing:.04em}
+  .stat+.stat{border-right:1px solid rgba(247,243,236,.14)}
+
+  /* Editorial section */
+  .editorial{padding:120px 0}
+  .ed-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .ed-photo{aspect-ratio:4/5;background-size:cover;background-position:center;border-radius:2px}
+  .editorial .eyebrow{margin-bottom:20px;display:block}
+  .editorial h2{font-size:clamp(2rem,3.4vw,3rem);font-weight:300;line-height:1.15;margin-bottom:24px}
+  .editorial p{font-size:1.08rem;color:var(--muted);font-weight:300;margin-bottom:18px;max-width:520px}
+  .ed-meta{margin-top:30px;display:flex;flex-direction:column;gap:14px}
+  .ed-meta div{display:flex;gap:14px;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
+  .ed-meta b{font-family:'Frank Ruhl Libre';font-weight:500;font-size:1.05rem;min-width:130px}
+  .ed-meta span{color:var(--muted);font-weight:300}
+
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr}
+    .hero-photo{min-height:46vh}
+    .hero-text{padding:54px 32px}
+    .ed-grid{grid-template-columns:1fr;gap:36px}
+    .nav-links{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <span class="logo-txt">טירה על הים</span>
+    <nav class="nav-links">
+      <a href="#">למה אנחנו</a><a href="#">גלריה</a><a href="#">אירועים</a><a href="#">צרו קשר</a>
+    </nav>
+    <a href="#" class="btn btn-line" style="padding:11px 24px;color:#fff;border-color:rgba(255,255,255,.6)">תיאום סיור</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <span class="eyebrow">גן אירועים · חוף הים · אשדוד</span>
+    <h1>אירוע מול הים,<br>עם תחושת <em>חופש</em></h1>
+    <p>גן אירועים על חוף ימה של אשדוד — לחתונות ולאירועי בוטיק, מ-50 עד 380 איש. נוף פתוח, אוויר ים, ושקט.</p>
+    <div class="hero-actions">
+      <a href="#" class="btn btn-solid">בדיקת תאריך</a>
+      <a href="#" class="btn btn-line">לצפייה בגלריה</a>
+    </div>
+  </div>
+  <div class="hero-photo" style="background-image:url('images/v01.jpeg')"></div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><b>50–380</b><span>אורחים בכל אירוע</span></div>
+    <div class="stat"><b>מול הים</b><span>נוף פתוח ושקיעה</span></div>
+    <div class="stat"><b>גן פתוח או סגור</b><span>בכל ימות השנה</span></div>
+    <div class="stat"><b>מטבח שף</b><span>מגוון וברמה גבוהה</span></div>
+  </div>
+</section>
+
+<!-- EDITORIAL -->
+<section class="editorial">
+  <div class="wrap ed-grid">
+    <div class="ed-photo" style="background-image:url('images/v07.jpeg')"></div>
+    <div>
+      <span class="eyebrow">למה טירה על הים</span>
+      <h2>המקום שבו כל פרט מתוכנן בשבילכם</h2>
+      <p>גן אירועים חדש בפריים לוקיישן על חוף ימה של אשדוד — מערכות סאונד ותאורה מהטובות בעולם, עיצוב קונספטואלי ומטבח שף מגוון ברמה הגבוהה ביותר.</p>
+      <div class="ed-meta">
+        <div><b>נוף ים פתוח</b><span>חופה ורחבה מול הים והשקיעה</span></div>
+        <div><b>גן פתוח או סגור</b><span>גמישות מלאה בכל מזג אוויר</span></div>
+        <div><b>ליווי אישי</b><span>מהסיור הראשון ועד הריקוד האחרון</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
